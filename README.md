@@ -5,6 +5,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-009688)
 ![Dataset](https://img.shields.io/badge/dados-IBM%20Telco%20Churn-1f70c1)
+![Link para o Kaggle Publicado](https://www.kaggle.com/code/juliacarvalho070406/previsao-churn))
 
 Modelo de machine learning que estima a probabilidade de um cliente de telecom cancelar o serviço e decide **quem deve receber uma oferta de retenção**, escolhendo o limiar de decisão que maximiza o lucro da campanha, e não só uma métrica estatística.
 
