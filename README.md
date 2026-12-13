@@ -8,9 +8,11 @@
 
 Modelo de machine learning que estima a probabilidade de um cliente de telecom cancelar o serviço e decide **quem deve receber uma oferta de retenção**, escolhendo o limiar de decisão que maximiza o lucro da campanha, e não só uma métrica estatística.
 
-Treinado no dataset público **[IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d)** (7.043 clientes, 26,5% de cancelamento), o mesmo publicado no [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Link para o [Kaggle] publica de autória própria (https://www.kaggle.com/code/juliacarvalho070406/previsao-churn). O projeto cobre o ciclo completo: limpeza, comparação de modelos com validação cruzada, avaliação honesta em dados de teste, explicabilidade, API REST, testes automatizados, Docker e CI.
+Treinado no dataset público **[IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d)** (7.043 clientes, 26,5% de cancelamento), o mesmo publicado no [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). O projeto cobre o ciclo completo: limpeza, comparação de modelos com validação cruzada, avaliação honesta em dados de teste, explicabilidade, API REST, testes automatizados, Docker e CI.
 
 ## Resultados
+
+[Kaggle](https://www.kaggle.com/code/juliacarvalho070406/previsao-churn) de autoria própria. 
 
 | Métrica (conjunto de teste, 1.409 clientes) | Valor |
 |---|---|
